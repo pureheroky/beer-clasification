@@ -1,0 +1,14 @@
+pandas>=2.2
+numpy>=2.0
+scikit-learn>=1.5
+joblib>=1.4
+matplotlib>=3.9
+seaborn>=0.13
+jupyter>=1.0
+fastapi>=0.115
+uvicorn[standard]>=0.30
+pydantic>=2.7
+mlflow>=2.14
+optuna>=3.6
+dvc[gdrive]>=3.50
+PyYAML>=6.0

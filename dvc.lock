@@ -1,0 +1,50 @@
+schema: '2.0'
+stages:
+  train:
+    cmd: .venv/bin/python -m src.train --config config.yaml
+    deps:
+    - path: config.yaml
+      hash: md5
+      md5: 9acce31bd3b391bbf070055cdeb7c81b
+      size: 1661
+    - path: data/recipeData.csv
+      hash: md5
+      md5: fa70199b0c21d612aa25d3e13b95b022
+      size: 13922809
+    - path: src/config.py
+      hash: md5
+      md5: 079af7df3a51ba55b82c9d79a54c6f29
+      size: 866
+    - path: src/data.py
+      hash: md5
+      md5: b1aec867bedfe215fa84cd44affe6c42
+      size: 4235
+    - path: src/features.py
+      hash: md5
+      md5: 0e1b518cd5f1d0db9c23b506d54e0160
+      size: 664
+    - path: src/metrics.py
+      hash: md5
+      md5: 6ee3cc8f7073a619ad3cb38e4f86309a
+      size: 387
+    - path: src/models.py
+      hash: md5
+      md5: 633ef3b3001022fea2b1d02f3c571635
+      size: 578
+    - path: src/train.py
+      hash: md5
+      md5: c2546e057a72d27fc5937e525e5de4dd
+      size: 4474
+    outs:
+    - path: artifacts/metadata.json
+      hash: md5
+      md5: 816aae4c1b14e7f974bf6dfbfb30c86d
+      size: 1396
+    - path: artifacts/metrics.json
+      hash: md5
+      md5: 951855889f850b9731be8626414ae7f2
+      size: 392
+    - path: artifacts/model.joblib
+      hash: md5
+      md5: cd44237d1d03e85ee974fdeb72cbaddd
+      size: 364034803

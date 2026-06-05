@@ -1,0 +1,6 @@
+[core]
+    site_cache_dir = .dvc/cache
+    remote = gdrive
+['remote "gdrive"']
+    url = gdrive://1tJdL7fWc__ry85QIJHG8biBEYBb-TT3L
+    gdrive_client_id = 874334743012-jpe0acc12oiajvikn9ermdq14f7um509.apps.googleusercontent.com

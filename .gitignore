@@ -1,0 +1,11 @@
+.venv
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+mlruns/
+artifacts/
+.cache/
+.dvc/cache/
+.dvc/tmp/
+.dvc/config.local

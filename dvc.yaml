@@ -1,0 +1,16 @@
+stages:
+  train:
+    cmd: .venv/bin/python -m src.train --config config.yaml
+    deps:
+      - src/config.py
+      - src/data.py
+      - src/features.py
+      - src/metrics.py
+      - src/models.py
+      - src/train.py
+      - data/recipeData.csv
+      - config.yaml
+    outs:
+      - artifacts/model.joblib
+      - artifacts/metadata.json
+      - artifacts/metrics.json
